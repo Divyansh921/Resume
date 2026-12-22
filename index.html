@@ -44,6 +44,37 @@
     .topline { flex-direction: column; gap: 0; }
     .right { text-align: left; }
   }
+  @media print {
+  @page {
+    size: A4; /* Or 'letter' depending on your preference */
+    margin: 0.35in 0.4in; /* Tighter top/bottom and left/right margins */
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    font-size: 9.5pt; /* Slightly scale down base text if needed */
+    line-height: 1.25;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  /* Tighten spacing between sections, headings, and bullet points */
+  h1, h2, h3 {
+    margin-top: 6px;
+    margin-bottom: 3px;
+  }
+
+  p, ul {
+    margin-top: 2px;
+    margin-bottom: 4px;
+  }
+
+  li {
+    margin-bottom: 2px;
+  }
+}
+
 </style>
 </head>
 <body>
